@@ -1,6 +1,8 @@
-# 1.1.1 - 2026-12-05
+# 1.0.2 - 2026-12-05
 
 ## Summary
+
+This is a security update that fixes multiple vulnerabilities by updating dependencies.
 
 ## Security Issues
 
