@@ -3082,7 +3082,7 @@ pynacl = ">=1.5"
 
 [[package]]
 name = "pathspec"
-version = "1.0.2"
+version = "1.1.1"
 description = "Utility library for gitignore style pattern matching of file paths."
 optional = false
 python-versions = ">=3.9"
